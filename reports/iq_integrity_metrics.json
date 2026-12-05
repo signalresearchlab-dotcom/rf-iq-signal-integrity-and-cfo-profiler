@@ -1,0 +1,11 @@
+{
+  "sample_rate_hz": 2400000.0,
+  "audited_samples": 4800000,
+  "dc_offset_i": -6.3e-05,
+  "dc_offset_q": 8e-05,
+  "iq_gain_imbalance_db": 0.0018,
+  "iq_quadrature_correlation": -0.00337,
+  "occupied_bw_3db_khz": 8.2,
+  "occupied_bw_10db_khz": 15.2,
+  "burst_to_noise_spectral_margin_db": 28.91
+}
