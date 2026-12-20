@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "sample_rate_hz": 2400000.0,
   "audited_samples": 4800000,
   "dc_offset_i": -6.3e-05,

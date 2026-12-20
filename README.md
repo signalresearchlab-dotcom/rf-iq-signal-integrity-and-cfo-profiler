@@ -14,3 +14,11 @@ A pre-demodulation RF signal characterization and quality-assurance toolkit in *
 * `scripts/iq_spectral_integrity_profiler.py` — Audits DC offset, I/Q gain/phase balance, burst-gated PSD, and STFT waterfall spectrograms.
 * `reports/iq_integrity_metrics.json` — Quantitative RF hardware and spectral integrity metrics.
 * `reports/iq_spectral_integrity_dashboard.png` — 3-panel burst PSD, I/Q constellation plane, and time-frequency waterfall plot.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
